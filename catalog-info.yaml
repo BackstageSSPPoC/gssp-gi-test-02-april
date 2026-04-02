@@ -1,0 +1,17 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: gssp-gi-test-02-april
+  description: Node app that displays time - named gssp-gi-test-02-april
+  annotations:
+    github.com/project-slug: BackstageSSPPoC/gssp-gi-test-02-april
+    backstage.io/techdocs-ref: dir:.
+    jenkins.io/job-full-name: Backstage_SSP_PoC/gssp-gi-test-02-april/main
+    argocd/app-name: gssp-gi-test-02-april
+    backstage.io/kubernetes-id: gssp-gi-test-02-april
+    backstage.io/kubernetes-namespace: default
+
+spec:
+  type: service
+  owner: development
+  lifecycle: experimental
